@@ -28,6 +28,8 @@
 <What the board is, in three sentences at most. Topology and the load-bearing
 ICs. What it is not, if a reader would otherwise assume it.>
 
+Incutec team agents: read `~/Incutec/AGENTS.md` (or `$INCUTEC_WORKSPACE/AGENTS.md`) first.
+
 ## Architecture
 
 <The signal and power chain, block by block, in prose. Roughly ten lines. Say
