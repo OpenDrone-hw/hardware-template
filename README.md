@@ -1,12 +1,8 @@
-**Template.** This is the README for a new OpenDrone hardware repository.
-Square-bracket text, the images and the badges below are placeholders: they do
-not resolve until a project fills them in.
-
-[Every repo starts planned and this README grows with it. Fill the brackets,
-keep the section order, delete this line and the Template note above. Sections marked "planned" go when
-the board reaches alpha: by then AGENTS.md carries the design and the renders
-and the shop badge take their place. Replace `images/front.png` and
-`images/back.png` with the board renders.]
+<!-- Template README for a new OpenDrone hardware repository. Fill the brackets,
+     keep the section order. Sections marked "planned" go at alpha, when
+     AGENTS.md carries the design and renders and the shop badge replace them.
+     No ownership, branch, assignment, status or problem lists here: status is
+     the badge, problems are GitHub issues. -->
 
 # [project name]
 
@@ -25,16 +21,12 @@ pairs with.]
 [From alpha on:
 [![Shop](https://img.shields.io/badge/shop-opendrone.be-ffb700)](https://opendrone.be/products/[product])
 [![Video](https://img.shields.io/badge/YouTube-[title]-FF0000?logo=youtube&logoColor=white)](https://www.youtube.com/watch?[product video link])
-[![OSHWA](https://img.shields.io/badge/OSHWA-BE000029-0099b0)](https://certification.oshwa.org/[OSHWA ID].html)
+[![OSHWA](https://img.shields.io/badge/OSHWA-[OSHWA%20ID]-0099b0)](https://certification.oshwa.org/[OSHWA ID].html)
 ]
-
-[Do not put ownership, active branch, or assignment state in the README. Use
-the repository's live project surfaces when that information is needed.]
 
 ## Why
 
-[Planned. Why this product, why open, what the closed alternatives get wrong.
-Three to six sentences.]
+[Planned. Why this product exists, three sentences at most.]
 
 ## Specifications
 
@@ -67,21 +59,12 @@ assembly), cost ceiling. One bullet each.]
 [Planned. Existing boards, teardowns, reference designs and what to take or
 avoid from each. Link, one line each. Longer notes go in `research/`.]
 
-## Design questions
-
-[Planned. Durable decisions the design still has to make, one bullet each. Delete a bullet when it is decided and move the answer
-up into Constraints or Specifications.]
-
-## In the line
-
-What pairs with what, and what is available:
-[opendrone.be](https://opendrone.be).
+Open questions and problems: [GitHub issues](../../issues).
 
 ## Contributing
 
-See [CONTRIBUTING.md](CONTRIBUTING.md).
-
-A repository holds design files only. Sourcing (suppliers, prices, quotes, RFQs, contacts) is handled by Incutec and never lives in OpenDrone repositories.
+See [CONTRIBUTING.md](CONTRIBUTING.md). What pairs with what, and what is
+available: [opendrone.be](https://opendrone.be).
 
 ## License
 
