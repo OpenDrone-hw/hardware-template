@@ -1,8 +1,6 @@
 <!-- Template README for a new OpenDrone hardware repository. Fill the brackets,
-     keep the section order. Sections marked "planned" go at alpha, when
-     AGENTS.md carries the design and renders and the shop badge replace them.
-     No ownership, branch, assignment, status or problem lists here: status is
-     the badge, problems are GitHub issues. -->
+     keep the section order. No ownership, branch, assignment, status or problem
+     lists here: status is the badge, problems are GitHub issues. -->
 
 # [project name]
 
@@ -26,7 +24,7 @@ pairs with.]
 
 ## Why
 
-[Planned. Why this product exists, three sentences at most.]
+[Why this product exists, three sentences at most.]
 
 ## Specifications
 
@@ -47,17 +45,6 @@ board does.]
 
 [From alpha on:]
 Technical write-up, part list and layout constraints: [AGENTS.md](AGENTS.md).
-
-## Constraints
-
-[Planned. What the design has to respect: size and mounting, firmware it must
-run, connectors and pinouts it must match, parts policy (LCSC, JLCPCB
-assembly), cost ceiling. One bullet each.]
-
-## Prior art
-
-[Planned. Existing boards, teardowns, reference designs and what to take or
-avoid from each. Link, one line each. Longer notes go in `research/`.]
 
 Open questions and problems: [GitHub issues](../../issues).
 
