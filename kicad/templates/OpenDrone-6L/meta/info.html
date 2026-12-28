@@ -4,7 +4,7 @@
   </head>
   <body>
     <h1>OpenDrone 6-layer board</h1>
-    <h2>Line-standard board setup</h2>
+    <h2>Board setup</h2>
 
     <p>
       Starting point for a new OpenDrone board. It carries no design: what it
@@ -23,7 +23,7 @@
     </ul>
 
     <p>
-      These are the JLCPCB-buildable numbers the line settled on. A board that
+      These are the numbers every OpenDrone board starts from. A board that
       needs something tighter or heavier expresses it as a custom rule in its
       <code>.kicad_dru</code>, not by moving the board minimum. The ESC boards
       are the worked example: 2 oz outer copper needs 0.16 mm on the outer
@@ -41,12 +41,8 @@
       violation severities in one step.
     </p>
 
-    <h3>Not set here</h3>
-    <p>
-      Net classes. Every board in the line currently has one class,
-      <code>Default</code>, and standardising them is open work rather than
-      something this template should decide.
-    </p>
+    <h3>Net classes</h3>
+    <p>One, <code>Default</code>.</p>
 
     <p>
       Conventions:

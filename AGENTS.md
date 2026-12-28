@@ -55,9 +55,8 @@ upstream. Do not restate upstream documentation.>
 | Maintainer | <GitHub team or handle> |
 | KiCad project | `hardware/<name>.kicad_pro` |
 | Root schematic | `hardware/<name>.kicad_sch` <plus sub-sheets, listed> |
-| Board | `hardware/<name>.kicad_pcb`, <N> layers, <thickness> |
-| Design rules | `hardware/<name>.kicad_dru`, canonical block plus <board-specific rules, or none> |
-| Board setup | <clearance, track, via and drill minimums from the board file> |
+| Board | `hardware/<name>.kicad_pcb` |
+| Design rules | `hardware/<name>.kicad_dru`, the template rules plus <board-specific rules, or none> |
 
 <!-- Mechanical repos: replace the KiCad rows with the CAD tool. -->
 
@@ -82,10 +81,4 @@ The [OpenDrone board rules](https://github.com/OpenDrone-hw/.github/blob/main/CO
 
 ## Revisions
 
-| Rev | Date | Change |
-|---|---|---|
-| <rev1> | <YYYY-MM-DD> | First release. |
-
-## By task
-
-<Tasks only this board has, with the real file names.>
+Per revision, with what changed: [releases](../../releases).
